@@ -15,7 +15,7 @@ sudo apt-get update && sudo apt-get install -y lolcat libxft-dev libharfbuzz-dev
 
 ## 2. Get and run the script
 > [!Note]
-> This setup uses the Alacritty terminal. You can customize it by editing `~/.config/alacritty/alacritty.toml`.
+> This setup uses the Terminator terminal. You can customize it by editing `~/.config/terminator/config`.
 
 ```
 wget https://raw.githubusercontent.com/blue-pho3nix/dwm-love/refs/heads/main/hellboy/hellboy-alacritty-terminal.sh && sudo bash hellboy-alacritty-terminal.sh
