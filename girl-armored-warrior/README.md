@@ -13,7 +13,7 @@ sudo apt-get update && sudo apt-get install -y gobuster fastfetch lf htop neomut
 
 ## 2. Get and run the script
 > [!Note]
-> This setup uses the Alacritty terminal. You can customize it by editing `~/.config/alacritty/alacritty.toml`.
+> This setup uses the Terminator terminal. You can customize it by editing `~/.config/terminator/config`.
 
 ```
 wget https://raw.githubusercontent.com/blue-pho3nix/dwm-love/refs/heads/main/girl-armored-warrior/girl-armored-warrior-alacritty-terminal.sh && sudo bash girl-armored-warrior-alacritty-terminal.sh
