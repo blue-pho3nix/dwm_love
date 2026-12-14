@@ -16,7 +16,7 @@ sudo apt-get update && sudo apt-get install -y gobuster fastfetch lf htop neomut
 > This setup uses the Terminator terminal. You can customize it by editing `~/.config/terminator/config`.
 
 ```
-wget https://raw.githubusercontent.com/blue-pho3nix/dwm-love/refs/heads/main/girl-armored-warrior/girl-armored-warrior-alacritty-terminal.sh && sudo bash girl-armored-warrior-alacritty-terminal.sh
+wget https://raw.githubusercontent.com/blue-pho3nix/dwm-love/refs/heads/main/girl-armored-warrior/girl-armored-warrior-terminator-terminal.sh && sudo bash girl-armored-warrior-terminator-terminal.sh
 ```
 
 ## 3. Log out and login using `DWM`
