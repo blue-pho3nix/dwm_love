@@ -18,12 +18,12 @@ static int smartgaps          = 0;        /* 1 means no outer gap when there is 
 static int showbar            = 1;        /* 0 means no bar */
 static int topbar             = 1;        /* 0 means bottom bar */
 static char *fonts[]          = { "NerdFontMono-Regular:size=14", "SymbolsNerdFontMono-Regular:pixelsize=18:antialias=true:autohint=true"  };
-static char normbgcolor[]           = "#495e57"; // Exterior BG
+static char normbgcolor[]           = "#485867"; // Exterior BG
 static char normbordercolor[]       = "#201f1e";
-static char normfgcolor[]           = "#a4ccbd";
-static char selfgcolor[]            = "#fbf1c7";
-static char selbordercolor[]        = "#bdae93";
-static char selbgcolor[]            = "#495e57";
+static char normfgcolor[]           = "#b0c5c8";
+static char selfgcolor[]            = "#aab386";
+static char selbordercolor[]        = "#86b3b3";
+static char selbgcolor[]            = "#485867";
 static char *colors[][3] = {
        /*               fg           bg           border   */
        [SchemeNorm] = { normfgcolor, normbgcolor, normbordercolor },
