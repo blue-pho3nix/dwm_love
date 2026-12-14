@@ -17,13 +17,13 @@ static int swallowfloating    = 0;        /* 1 means swallow floating windows by
 static int smartgaps          = 0;        /* 1 means no outer gap when there is only one window */
 static int showbar            = 1;        /* 0 means no bar */
 static int topbar             = 1;        /* 0 means bottom bar */
-static char *fonts[]          = { "NerdFontMono-Regular:size=14", "SymbolsNerdFontMono-Regular:pixelsize=18:antialias=true:autohint=true"  };
-static char normbgcolor[]           = "#010083"; // Exterior BG
+static char *fonts[]          = { "NerdFontMono-Regular:size=16", "SymbolsNerdFontMono-Regular:pixelsize=18:antialias=true:autohint=true"  };
+static char normbgcolor[]           = "#0000a4"; // Exterior BG
 static char normbordercolor[]       = "#000000";
-static char normfgcolor[]           = "#29fffe";
-static char selfgcolor[]            = "#fe13fa";
-static char selbordercolor[]        = "#010083";
-static char selbgcolor[]            = "#010083";
+static char normfgcolor[]           = "#ffff4e";
+static char selfgcolor[]            = "#ff73fd";
+static char selbordercolor[]        = "#ff73fd";
+static char selbgcolor[]            = "#0000a4";
 static char *colors[][3] = {
        /*               fg           bg           border   */
        [SchemeNorm] = { normfgcolor, normbgcolor, normbordercolor },
