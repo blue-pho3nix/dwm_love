@@ -12,7 +12,7 @@
     show_titlebar = False
     scrollbar_position = hidden
     scrollback_infinite = True
-    palette = "#485867:#b38686:#87b386:#aab386:#868cb3:#b386b2:#86b3b3:#b0c5c8:#8299a1:#b38686:#87b386:#aab386:#868cb3:#b386b2:#86b3b3:#e3efef"
+    palette = "#485867:#b38686:#0FFF50:#aab386:#868cb3:#b386b2:#86b3b3:#b0c5c8:#8299a1:#b38686:#0FFF50:#aab386:#868cb3:#b386b2:#86b3b3:#e3efef"
     use_system_font = False
     copy_on_selection = True
     title_use_system_font = False
@@ -25,4 +25,3 @@
       type = Terminal
       parent = window0
 [plugins]
-
