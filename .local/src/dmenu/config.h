@@ -14,7 +14,7 @@ static const char *prompt      = NULL;      /* -p  option; prompt to the left of
 static const char *colors[SchemeLast][2] = {
 	/*     fg         bg       */
         [SchemeNorm] = { "#b0c5c8", "#485867" },
-        [SchemeSel] = { "#87b386", "#485867" },
+        [SchemeSel] = { "#868cb3", "#485867" },
         [SchemeOut] = { "#000000", "#00ffff" },
 };
 static const unsigned int alphas[SchemeLast][2] = {
