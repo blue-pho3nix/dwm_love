@@ -1,0 +1,27 @@
+[global_config]
+  window_state = maximise
+[keybindings]
+[profiles]
+  [[default]]
+    use_theme_colors = False
+    background_color = "#2F1E2E"
+    background_darkness = 0.86
+    background_type = transparent
+    cursor_shape = ibeam
+    font = Fira Code Medium 14
+    foreground_color = "#A39E9B"
+    show_titlebar = False
+    scrollback_infinite = True
+    palette = "#2F1E2E:#EF6155:#48B685:#FEC418:#06B6EF:#815BA4:#5BC4BF:#A39E9B:#776E71:#EF6155:#48B685:#FEC418:#06B6EF:#815BA4:#5BC4BF:#E7E9DB"
+    use_system_font = False
+    copy_on_selection = True
+    title_use_system_font = False
+[layouts]
+  [[default]]
+    [[[window0]]]
+      type = Window
+      parent = ""
+    [[[child1]]]
+      type = Terminal
+      parent = window0
+[plugins]
