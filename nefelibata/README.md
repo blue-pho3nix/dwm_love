@@ -18,7 +18,7 @@ sudo apt-get update && sudo apt-get install -y gobuster fastfetch lf htop neomut
 > This setup uses the Terminator terminal. You can customize it by editing `~/.config/terminator/config`.
 
 ```
-wget https://raw.githubusercontent.com/blue-pho3nix/dwm-love/refs/heads/main/nefelibata/nefelibata-alacritty-terminal.sh && sudo bash nefelibata-alacritty-terminal.sh
+wget https://raw.githubusercontent.com/blue-pho3nix/dwm_love/refs/heads/main/nefelibata/nefelibata-terminator-terminal.sh && sudo bash nefelibata-terminator-terminal.sh
 ```
 
 ## 3. Log out and login using `DWM`
