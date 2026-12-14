@@ -18,7 +18,7 @@ sudo apt-get update && sudo apt-get install -y lolcat libxft-dev libharfbuzz-dev
 > This setup uses the Terminator terminal. You can customize it by editing `~/.config/terminator/config`.
 
 ```
-wget https://raw.githubusercontent.com/blue-pho3nix/dwm-love/refs/heads/main/hellboy/hellboy-alacritty-terminal.sh && sudo bash hellboy-alacritty-terminal.sh
+wget https://raw.githubusercontent.com/blue-pho3nix/dwm-love/refs/heads/main/hellboy/hellboy-terminator-terminal.sh && sudo bash hellboy-terminator-terminal.sh
 ```
 
 ## 3. Log out and login using `DWM`
