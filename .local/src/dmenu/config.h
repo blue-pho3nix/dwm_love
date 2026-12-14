@@ -13,8 +13,8 @@ static const unsigned int fgalpha = OPAQUE;
 static const char *prompt      = NULL;      /* -p  option; prompt to the left of input field */
 static const char *colors[SchemeLast][2] = {
 	/*     fg         bg       */
-        [SchemeNorm] = { "#f6eff6", "#1b2738" },
-        [SchemeSel] = { "#46e6fe", "#1b2738" },
+        [SchemeNorm] = { "#a6b2c0", "#1b2738" },
+        [SchemeSel] = { "#7fb5ff", "#1b2738" },
         [SchemeOut] = { "#000000", "#00ffff" },
 };
 static const unsigned int alphas[SchemeLast][2] = {
