@@ -19,10 +19,10 @@ static int showbar            = 1;        /* 0 means no bar */
 static int topbar             = 1;        /* 0 means bottom bar */
 static char *fonts[]          = { "NerdFontMono-Regular:size=14", "SymbolsNerdFontMono-Regular:pixelsize=18:antialias=true:autohint=true"  };
 static char normbgcolor[]           = "#1b2738"; // Exterior BG
-static char normbordercolor[]       = "#0a0a0d";
-static char normfgcolor[]           = "#f6eff6";
-static char selfgcolor[]            = "#46e6fe";
-static char selbordercolor[]        = "#a2f766";
+static char normbordercolor[]       = "#1b2738";
+static char normfgcolor[]           = "#a6b2c0";
+static char selfgcolor[]            = "#7fb5ff";
+static char selbordercolor[]        = "#85cc95";
 static char selbgcolor[]            = "#1b2738";
 static char *colors[][3] = {
        /*               fg           bg           border   */
