@@ -4,8 +4,8 @@
 static int topbar = 1;                      /* -b  option; if 0, dmenu appears at bottom     */
 /* -fn option overrides fonts[0]; default X11 font or font set */
 static const char *fonts[] = {
-	"NerdFontMono-Regular:size=12",
-	"SymbolsNerdFont-Regular:pixelsize=14:antialias=true:autohint=tru"
+	"NerdFontMono-Regular:size=14",
+	"SymbolsNerdFont-Regular:pixelsize=16:antialias=true:autohint=tru"
 
 };
 static const unsigned int bgalpha = 0xe0;
@@ -13,8 +13,8 @@ static const unsigned int fgalpha = OPAQUE;
 static const char *prompt      = NULL;      /* -p  option; prompt to the left of input field */
 static const char *colors[SchemeLast][2] = {
 	/*     fg         bg       */
-        [SchemeNorm] = { "#a4ccbd", "#495e57" },
-        [SchemeSel] = { "#fbf1c7", "#495e57" },
+        [SchemeNorm] = { "#b0c5c8", "#485867" },
+        [SchemeSel] = { "#aab386", "#485867" },
         [SchemeOut] = { "#000000", "#00ffff" },
 };
 static const unsigned int alphas[SchemeLast][2] = {
