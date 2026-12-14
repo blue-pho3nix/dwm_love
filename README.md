@@ -1,5 +1,5 @@
 # Dotfiles for Nefelibata DWM Rice w/ Alacritty Terminal 
 DWM Love
 
-![image](https://github.com/user-attachments/assets/da9fbc56-2c66-4447-b3df-132513299f1a)
-![image](https://github.com/user-attachments/assets/51c391f9-3422-486c-89a7-c93b1b26613e)
+![](https://github.com/user-attachments/assets/9e003639-499c-4f24-96b1-09027d007e84)
+![](https://github.com/user-attachments/assets/042fbe54-d792-4ef8-aa6b-a29c83a33427)
