@@ -4,7 +4,8 @@
 > [!Note]
 > Inspiration: https://github.com/xct/kali-clean
 
-![image](https://github.com/user-attachments/assets/67a1dc77-ce23-4fba-95b4-4a1f7bc01a1f)
+![](https://github.com/user-attachments/assets/5e024efe-70c2-4400-8dcb-d9c99d7fe71e)
+
 
 ## 1. Install the dependencies for LARB, DWM, and lolcat for the `.zshrc`
 > [!Note]
