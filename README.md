@@ -156,6 +156,9 @@ Add or remove programs under `COMMANDS`.
 > Enjoy! <3 <br>
 
 ---
+
+## Themes 
+
 ### [Install Yuumi Art Revive](https://github.com/blue-pho3nix/dwm-love/tree/main/yuumi-art-revive)
 > [!Note]
 > Inspiration: https://github.com/xct/kali-clean
@@ -178,27 +181,27 @@ Add or remove programs under `COMMANDS`.
 
 ## [!] Themes Under Construction [!]:
 > making these compatible with terminator...
-### [Install Black Borland](https://github.com/blue-pho3nix/dwm-love/tree/main/black-borland)
+### [Black Borland](https://github.com/blue-pho3nix/dwm-love/tree/main/black-borland)
 ![image](https://github.com/user-attachments/assets/10538829-32da-47b0-8969-77167a429831)
 
-### [Install Flower](https://github.com/blue-pho3nix/dwm-love/tree/main/flower)
+### [Flower](https://github.com/blue-pho3nix/dwm-love/tree/main/flower)
 ![](https://github.com/user-attachments/assets/1862c7c2-e85b-4ee6-88fd-54590d3fef2e)
 
-### [Install Ghost in the Shell](https://github.com/blue-pho3nix/dwm-love/tree/main/ghost-in-the-shell)
+### [Ghost in the Shell](https://github.com/blue-pho3nix/dwm-love/tree/main/ghost-in-the-shell)
 
 ![image](https://github.com/user-attachments/assets/e4518448-6874-4a17-86a3-6054e51aa7e9)
 ![image](https://github.com/user-attachments/assets/e8949de7-1596-4ac4-931c-80fe6ad78e88)
 
-### [Install Maleficent](https://github.com/blue-pho3nix/dwm-love/tree/main/maleficent)
+### [Maleficent](https://github.com/blue-pho3nix/dwm-love/tree/main/maleficent)
 
 ![](https://github.com/user-attachments/assets/14b736ed-7976-4e1d-964f-76679003a447)
 
-### [Install Source Target](https://github.com/blue-pho3nix/dwm-love/tree/main/source-target)
+### [Source Target](https://github.com/blue-pho3nix/dwm-love/tree/main/source-target)
 
 ![image](https://github.com/user-attachments/assets/6a3edf70-e7ad-4ce8-9178-3926bea259cf)
 ![image](https://github.com/user-attachments/assets/4a4ba33b-f38f-4e29-a1dd-e0a1f4b3c323)
 
-### [Install Hellboy](https://github.com/blue-pho3nix/dwm-love/tree/main/hellboy)
+### [Hellboy](https://github.com/blue-pho3nix/dwm-love/tree/main/hellboy)
 
 ![](https://github.com/user-attachments/assets/9ae054ce-c8fc-4b6f-94a7-f1562d27eef2)
 ![](https://github.com/user-attachments/assets/5e4b35f0-9f69-4d47-9a77-40288dd748b7)
