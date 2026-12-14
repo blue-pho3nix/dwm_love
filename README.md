@@ -186,9 +186,7 @@ Add or remove programs under `COMMANDS`.
 > [!Note]
 > Inspiration: https://github.com/xct/kali-clean
 
-![image](https://github.com/user-attachments/assets/047ca8f7-3331-4b6a-af16-7c9d5891376c)
-
-
+![](https://github.com/user-attachments/assets/5e024efe-70c2-4400-8dcb-d9c99d7fe71e)
 
 ---
 
