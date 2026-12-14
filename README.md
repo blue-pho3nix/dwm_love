@@ -191,7 +191,7 @@ Add or remove programs under `COMMANDS`.
 ---
 
 ### [Install Girl Armored Warrior](https://github.com/blue-pho3nix/dwm-love/tree/main/girl-armored-warrior)
-![image](https://github.com/user-attachments/assets/8e510a36-3e80-403f-a6e7-99fb7727d680)
+![](https://github.com/user-attachments/assets/31ffc121-8ec6-43b9-95a7-43067a22c951)
 
 ---
 
