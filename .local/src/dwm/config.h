@@ -21,8 +21,8 @@ static char *fonts[]          = { "NerdFontMono-Regular:size=16", "SymbolsNerdFo
 static char normbgcolor[]           = "#485867"; // Exterior BG
 static char normbordercolor[]       = "#201f1e";
 static char normfgcolor[]           = "#b0c5c8";
-static char selfgcolor[]            = "#87b386";
-static char selbordercolor[]        = "#86b3b3";
+static char selfgcolor[]            = "#868cb3";
+static char selbordercolor[]        = "#868cb3";
 static char selbgcolor[]            = "#485867";
 static char *colors[][3] = {
        /*               fg           bg           border   */
