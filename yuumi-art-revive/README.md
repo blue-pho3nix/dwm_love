@@ -21,7 +21,7 @@ sudo apt-get update && sudo apt-get install -y gobuster fastfetch lf htop neomut
 > This setup uses the Terminator terminal. You can customize it by editing `~/.config/terminator/config`.
 
 ```
-wget https://raw.githubusercontent.com/blue-pho3nix/dwm-love/refs/heads/main/yuumi-art-revive/yuumi-art-revive-alacritty-terminal-install.sh && sudo bash yuumi-art-revive-alacritty-terminal-install.sh
+wget https://raw.githubusercontent.com/blue-pho3nix/dwm-love/refs/heads/main/yuumi-art-revive/yuumi-art-revive-alacritty-terminal-install.sh && sudo bash yuumi-art-revive-terminator-terminal-install.sh
 ```
 
 ## 3. Log out and login using `DWM`
