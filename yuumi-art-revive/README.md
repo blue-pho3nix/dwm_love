@@ -18,7 +18,7 @@ sudo apt-get update && sudo apt-get install -y gobuster fastfetch lf htop neomut
 ## 2. Get and run the script
 
 > [!Note]
-> This setup uses the Alacritty terminal. You can customize it by editing `~/.config/alacritty/alacritty.toml`.
+> This setup uses the Terminator terminal. You can customize it by editing `~/.config/terminator/config`.
 
 ```
 wget https://raw.githubusercontent.com/blue-pho3nix/dwm-love/refs/heads/main/yuumi-art-revive/yuumi-art-revive-alacritty-terminal-install.sh && sudo bash yuumi-art-revive-alacritty-terminal-install.sh
