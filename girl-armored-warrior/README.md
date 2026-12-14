@@ -1,7 +1,9 @@
 
 
-# Install Girl Armored Warrior on Kali
-![image](https://github.com/user-attachments/assets/2c47b31e-5b56-4c5a-8a1c-23cc2e8266c8)
+# Install Girl Armored Warrior on Kali}
+
+
+![](https://github.com/user-attachments/assets/31ffc121-8ec6-43b9-95a7-43067a22c951)
 
 ## 1. Install the dependencies for LARB, DWM, and lolcat for the `.zshrc`
 > [!Note]
