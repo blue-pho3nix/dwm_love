@@ -176,6 +176,9 @@ Add or remove programs under `COMMANDS`.
 ![](https://github.com/user-attachments/assets/9e003639-499c-4f24-96b1-09027d007e84)
 ![](https://github.com/user-attachments/assets/042fbe54-d792-4ef8-aa6b-a29c83a33427)
 
+### [Hellboy](https://github.com/blue-pho3nix/dwm-love/tree/main/hellboy)
+
+![](https://github.com/user-attachments/assets/986ce656-7363-457d-abb1-f87a602fba3a)
 
 ---
 
@@ -201,7 +204,5 @@ Add or remove programs under `COMMANDS`.
 ![image](https://github.com/user-attachments/assets/6a3edf70-e7ad-4ce8-9178-3926bea259cf)
 ![image](https://github.com/user-attachments/assets/4a4ba33b-f38f-4e29-a1dd-e0a1f4b3c323)
 
-### [Hellboy](https://github.com/blue-pho3nix/dwm-love/tree/main/hellboy)
 
-![](https://github.com/user-attachments/assets/9ae054ce-c8fc-4b6f-94a7-f1562d27eef2)
-![](https://github.com/user-attachments/assets/5e4b35f0-9f69-4d47-9a77-40288dd748b7)
+
