@@ -115,6 +115,8 @@ lol()
 
 COMMANDS=(
 	msfconsole
+    ls
+    cat
 )
 
 for COMMAND in "${COMMANDS[@]}"; do
