@@ -1,4 +1,4 @@
-# Dotfiles for Nefelibata DWM Rice w/ Alacritty Terminal 
+# Dotfiles for Nefelibata DWM Rice w/ Terminator Terminal 
 DWM Love
 
 ![](https://github.com/user-attachments/assets/9e003639-499c-4f24-96b1-09027d007e84)
