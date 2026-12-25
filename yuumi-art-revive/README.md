@@ -39,6 +39,6 @@ wget https://raw.githubusercontent.com/blue-pho3nix/dwm_love/refs/heads/main/yuu
 - [dotfiles](https://github.com/blue-pho3nix/dwm-love/tree/yuumi-art-revive-alacritty-dotfiles)
 
 ```
-git clone -b yuumi-art-revive-alacritty-dotfiles https://github.com/blue-pho3nix/dwm-love.git
+git clone -b yuumi-art-revive-terminator-dotfiles https://github.com/blue-pho3nix/dwm-love.git
 ```
 
