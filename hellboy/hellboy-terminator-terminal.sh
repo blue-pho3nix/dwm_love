@@ -5,7 +5,7 @@
 
 ### VARIABLES ###
 dotfilesrepo="https://github.com/blue-pho3nix/dwm-love.git"
-branch="hellboy-alacritty-dotfiles"
+branch="hellboy-terminator-dotfiles"
 export TERM=ansi
 
 ### FUNCTIONS ###
