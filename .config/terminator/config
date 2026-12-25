@@ -3,9 +3,8 @@
 [keybindings]
 [profiles]
   [[default]]
-    use_theme_colors = False
     background_color = "#0A0A0F"
-    background_darkness = 0.69
+    background_darkness = 0.81
     background_type = transparent
     cursor_shape = ibeam
     font = Fira Code Medium 14
@@ -13,7 +12,7 @@
     show_titlebar = False
     scrollbar_position = hidden
     scrollback_infinite = True
-    palette = "#1A1A2E:#F51D28:#00FF9F:#FFFC00:#7B2FFF:#FF00FF:#00FFFF:#D4B3F7:#2A2A4E:#F51D28:#33FFB2:#FFFE33:#9955FF:#FF55FF:#55FFFF:#FFFFFF"
+    palette = "#1a1a2e:#f51d28:#00ff9f:#fffc00:#7b2fff:#ff00ff:#00ffff:#d4b3f7:#2a2a4e:#f51d28:#33ffb2:#fffe33:#9955ff:#ff55ff:#55ffff:#ffffff"
     use_system_font = False
     copy_on_selection = True
     title_use_system_font = False
