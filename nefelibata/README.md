@@ -35,5 +35,5 @@ wget https://raw.githubusercontent.com/blue-pho3nix/dwm_love/refs/heads/main/nef
 - [dotfiles](https://github.com/blue-pho3nix/dwm-love/tree/nefelibata-alacritty-dotfiles)
 
 ```
-git clone -b nefelibata-alacritty-dotfiles https://github.com/blue-pho3nix/dwm-love.git
+git clone -b nefelibata-terminator-dotfiles https://github.com/blue-pho3nix/dwm-love.git
 ```
