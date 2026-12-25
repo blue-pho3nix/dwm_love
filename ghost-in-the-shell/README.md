@@ -1,8 +1,9 @@
 
 
 # Install Ghost in the Shell on Kali
-![image](https://github.com/user-attachments/assets/8373d216-e58b-45d7-9fa7-f3a9b612fa0f)
-![image](https://github.com/user-attachments/assets/814c738b-846c-4162-8ece-a0480e1b0401)
+![](https://github.com/user-attachments/assets/68f763e2-b3fe-429e-918f-9b67c7fa31b1)
+![](https://github.com/user-attachments/assets/889d7d26-fa2d-4fdf-9ff5-9cdad402a6e8)
+
 
 
 ## 1. Install the dependencies for LARB, DWM, and lolcat for the `.zshrc`
