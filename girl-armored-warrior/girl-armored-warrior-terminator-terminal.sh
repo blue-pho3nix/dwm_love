@@ -5,7 +5,7 @@
 
 ### VARIABLES ###
 dotfilesrepo="https://github.com/blue-pho3nix/dwm-love.git"
-branch="girl-armored-warrior-alacritty-dotfiles"
+branch="girl-armored-warrior-terminator-dotfiles"
 export TERM=ansi
 
 ### FUNCTIONS ###
