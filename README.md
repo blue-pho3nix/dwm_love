@@ -184,6 +184,11 @@ Default background
 Change background w/ `setbg ~/.config/wallpaper/0x0.webp`
 ![](https://github.com/user-attachments/assets/986ce656-7363-457d-abb1-f87a602fba3a)
 
+### [Ghost in the Shell](https://github.com/blue-pho3nix/dwm-love/tree/main/ghost-in-the-shell)
+
+![](https://github.com/user-attachments/assets/68f763e2-b3fe-429e-918f-9b67c7fa31b1)
+![](https://github.com/user-attachments/assets/889d7d26-fa2d-4fdf-9ff5-9cdad402a6e8)
+
 ---
 
 ## [!] Themes Under Construction [!]:
@@ -194,10 +199,6 @@ Change background w/ `setbg ~/.config/wallpaper/0x0.webp`
 ### [Flower](https://github.com/blue-pho3nix/dwm-love/tree/main/flower)
 ![](https://github.com/user-attachments/assets/1862c7c2-e85b-4ee6-88fd-54590d3fef2e)
 
-### [Ghost in the Shell](https://github.com/blue-pho3nix/dwm-love/tree/main/ghost-in-the-shell)
-
-![image](https://github.com/user-attachments/assets/e4518448-6874-4a17-86a3-6054e51aa7e9)
-![image](https://github.com/user-attachments/assets/e8949de7-1596-4ac4-931c-80fe6ad78e88)
 
 ### [Maleficent](https://github.com/blue-pho3nix/dwm-love/tree/main/maleficent)
 
