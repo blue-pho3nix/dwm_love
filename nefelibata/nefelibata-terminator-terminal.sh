@@ -5,7 +5,7 @@
 
 ### VARIABLES ###
 dotfilesrepo="https://github.com/blue-pho3nix/dwm-love.git"
-branch="nefelibata-alacritty-dotfiles"
+branch="nefelibata-terminator-dotfiles"
 export TERM=ansi
 
 ### FUNCTIONS ###
