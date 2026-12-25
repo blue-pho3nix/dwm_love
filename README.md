@@ -189,25 +189,7 @@ Change background w/ `setbg ~/.config/wallpaper/0x0.webp`
 ![](https://github.com/user-attachments/assets/68f763e2-b3fe-429e-918f-9b67c7fa31b1)
 ![](https://github.com/user-attachments/assets/889d7d26-fa2d-4fdf-9ff5-9cdad402a6e8)
 
----
 
-## [!] Themes Under Construction [!]:
-> making these compatible with terminator...
-### [Black Borland](https://github.com/blue-pho3nix/dwm-love/tree/main/black-borland)
-![image](https://github.com/user-attachments/assets/10538829-32da-47b0-8969-77167a429831)
-
-### [Flower](https://github.com/blue-pho3nix/dwm-love/tree/main/flower)
-![](https://github.com/user-attachments/assets/1862c7c2-e85b-4ee6-88fd-54590d3fef2e)
-
-
-### [Maleficent](https://github.com/blue-pho3nix/dwm-love/tree/main/maleficent)
-
-![](https://github.com/user-attachments/assets/14b736ed-7976-4e1d-964f-76679003a447)
-
-### [Source Target](https://github.com/blue-pho3nix/dwm-love/tree/main/source-target)
-
-![image](https://github.com/user-attachments/assets/6a3edf70-e7ad-4ce8-9178-3926bea259cf)
-![image](https://github.com/user-attachments/assets/4a4ba33b-f38f-4e29-a1dd-e0a1f4b3c323)
 
 
 
