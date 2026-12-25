@@ -5,7 +5,7 @@
 
 ### VARIABLES ###
 dotfilesrepo="https://github.com/blue-pho3nix/dwm-love.git"
-branch="ghost-in-the-shell-alacritty-dotfiles"
+branch="ghost-in-the-shell-terminator-dotfiles"
 export TERM=ansi
 
 ### FUNCTIONS ###
