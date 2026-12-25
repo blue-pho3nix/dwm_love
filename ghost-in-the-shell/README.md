@@ -18,7 +18,7 @@ sudo apt-get update && sudo apt-get install -y gobuster fastfetch lf htop neomut
 > This setup uses the Terminator terminal. You can customize it by editing `~/.config/terminator/config`.
 
 ```
-wget https://raw.githubusercontent.com/blue-pho3nix/dwm-love/refs/heads/main/ghost-in-the-shell/ghost-in-the-shell-alacritty-terminal.sh && sudo bash ghost-in-the-shell-alacritty-terminal.sh
+wget https://raw.githubusercontent.com/blue-pho3nix/dwm-love/refs/heads/main/ghost-in-the-shell/ghost-in-the-shell-terminator-terminal.sh && sudo bash ghost-in-the-shell-terminator-terminal.sh
 ```
 
 ## 3. Log out and login using `DWM`
