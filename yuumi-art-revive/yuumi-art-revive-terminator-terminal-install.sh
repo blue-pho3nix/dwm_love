@@ -5,7 +5,7 @@
 
 ### VARIABLES ###
 dotfilesrepo="https://github.com/blue-pho3nix/dwm-love.git"
-branch="yuumi-art-revive-alacritty-dotfiles"
+branch="yuumi-art-revive-terminator-dotfiles"
 export TERM=ansi
 
 ### FUNCTIONS ###
