@@ -36,6 +36,6 @@ wget https://raw.githubusercontent.com/blue-pho3nix/dwm-love/refs/heads/main/gir
 - [dotfiles](https://github.com/blue-pho3nix/dwm-love/tree/girl-armored-warrior-alacritty-dotfiles)
 
 ```
-git clone -b girl-armored-warrior-alacritty-dotfiles https://github.com/blue-pho3nix/dwm-love.git
+git clone -b girl-armored-warrior-terminator-dotfiles https://github.com/blue-pho3nix/dwm-love.git
 ```
 
