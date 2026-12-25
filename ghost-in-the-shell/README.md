@@ -38,5 +38,5 @@ wget https://raw.githubusercontent.com/blue-pho3nix/dwm-love/refs/heads/main/gho
 - [dotfiles](https://github.com/blue-pho3nix/dwm-love/tree/ghost-in-the-shell-alacritty-dotfiles)
 
 ```
-git clone -b ghost-in-the-shell-alacritty-dotfiles https://github.com/blue-pho3nix/dwm-love.git
+git clone -b ghost-in-the-shell-terminator-dotfiles https://github.com/blue-pho3nix/dwm-love.git
 ```
