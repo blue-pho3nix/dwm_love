@@ -41,5 +41,5 @@ wget https://raw.githubusercontent.com/blue-pho3nix/dwm-love/refs/heads/main/hel
 - [dotfiles](https://github.com/blue-pho3nix/dwm-love/tree/hellboy-alacritty-dotfiles)
 
 ```
-git clone -b hellboy-alacritty-dotfiles https://github.com/blue-pho3nix/dwm-love.git
+git clone -b hellboy-terminator-dotfiles https://github.com/blue-pho3nix/dwm-love.git
 ```
