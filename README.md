@@ -1,5 +1,5 @@
-# Dotfiles for Ghost in the Shell DWM Rice w/ Alacritty Terminal 
+# Dotfiles for Ghost in the Shell DWM Rice w/ Terminator Terminal 
 DWM Love
 
-![image](https://github.com/user-attachments/assets/136845a7-6cf3-432f-aeb7-0024a0a44a78)
-![image](https://github.com/user-attachments/assets/814c738b-846c-4162-8ece-a0480e1b0401)
+![](https://github.com/user-attachments/assets/68f763e2-b3fe-429e-918f-9b67c7fa31b1)
+![](https://github.com/user-attachments/assets/889d7d26-fa2d-4fdf-9ff5-9cdad402a6e8)
